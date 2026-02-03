@@ -13,6 +13,7 @@ import fontforge
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.color = False
     ap.add_argument('paths', metavar='FILE', nargs='+')
     options = ap.parse_args()
     xc = 0
